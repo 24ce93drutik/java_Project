@@ -1,0 +1,8 @@
+The Digital Clock project is a Java-based desktop application built using the Swing framework. It displays the current time and date in a clean digital format, updating automatically every second. The project focuses on providing a customizable and interactive user interface, allowing users to personalize the clock’s appearance and time zone according to their preferences.
+The main objective of this project is to demonstrate the use of Java GUI components, event handling, and real-time updates using a timer mechanism. The clock not only shows the local time but also allows users to switch between different international time zones instantly.
+Java Swing for GUI design (JFrame, JLabel, JButton, JPanel, JComboBox).
+Event Handling for button clicks and user interactions.
+javax.swing.Timer for real-time clock updates every second.
+SimpleDateFormat for time and date formatting.
+TimeZone class for handling global time zone conversions.
+JColorChooser for dynamic color customization.
